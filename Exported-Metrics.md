@@ -1,3 +1,5 @@
+This page is currently out-of-date for version 0.9.3
+
 Metric  | Type  | Help
 ------- |------ |------
 cassandra_buffer_pool_misses_total | Counter | Total number of requests to the BufferPool requiring allocation of a new ByteBuffer.
